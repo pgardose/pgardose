@@ -1,75 +1,48 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Righteous&size=30&duration=3000&pause=500&color=58A6FF&center=true&vCenter=true&width=700&height=70&lines=Pearl+Kristian+M.+Gardose;Aspiring+Full-Stack+Developer;C+%7C+C%2B%2B+%7C+Java+%7C+Python+%7C+JavaScript+%7C+PHP" alt="Typing SVG" />
-</div>
+```text
+                 ┌──────────────────────────────────┐
+        python ──┤ 1                             14 ├── gpu architecture
+          java ──┤ 2                             13 ├── fpga
+    javascript ──┤ 3                             12 ├── llm integration
+           php ──┤ 4           PKG-01            11 ├── prompt engineering
+             c ──┤ 5      P. K. M. GARDOSE       10 ├── laravel
+           c++ ──┤ 6                              9 ├── flask
+      asm/tasm ──┤ 7                              8 ├── node.js + mysql
+                 └──────────────────────────────────┘
+```
 
-## 👨‍💻 About Me
+# Pearl Kristian Gardose
 
-I'm a **Java-Licensed ITS Oracle Professional** with a passion for technology and innovation. My journey spans both software and hardware domains:
+Software developer on the way to AI engineering. I write backends in Java, Python and PHP, wire large language models into real applications, and I'm learning GPU architecture well enough to build one from scratch.
 
-### 🎓 **Professional Background**
-- **Java Certified** | Oracle ITS Licensed Professional
-- Aspiring to become a Full-Stack Developer with expertise in Java, Python, JavaScript, and PHP
-- Strong foundation in backend systems and scalable architecture
+## What I'm working on
 
+- **LLMs in applications:** integrating models into apps, prompt design, and tuning for speed and output quality
+- **Full-stack work:** Laravel, Flask and Node.js on top of MySQL
+- **Hardware:** GPU architecture, FPGA programming, and where hardware acceleration meets AI
 
-### 🤖 **Current Focus**
-- **AI Integration & LLMs** - Exploring how to seamlessly integrate large language models into applications
-- **LLM Optimization** - Studying techniques to fine-tune and optimize model performance
-- **Prompt Engineering** - Crafting effective prompts for better AI outputs
+## Building a GPU from scratch
 
-### 🚀 **Big Dream**
-Become an **AI Engineer** who bridges the gap between traditional software development and cutting-edge artificial intelligence systems. I'm committed to mastering AI/ML technologies and building intelligent solutions.
+The long project. Progress gets checked off here as each stage works on real hardware.
 
-### 🔧 **Hardware Enthusiast**
-Beyond software, I'm deeply passionate about **hardware engineering**:
-- Currently learning GPU architecture and design
-- Planning to **build a working GPU from scratch** (ambitious but achievable!)
-- Interested in FPGA programming and hardware optimization
-- Exploring the intersection of hardware acceleration and AI
+- [ ] Digital logic and HDL fundamentals *(in progress)*
+- [ ] ALU and register file running on an FPGA
+- [ ] A single shader core that executes its own instruction set
+- [ ] Memory controller and on-chip cache
+- [ ] Multiple cores with a warp scheduler
+- [ ] Run a matrix multiply end to end
 
-### 🌟 **Core Values**
-- **Continuous Learning** - Always exploring new technologies
-- **Problem Solving** - Building practical solutions to real challenges
-- **Innovation** - Pushing boundaries between software and hardware
-- **Open to Collaboration** - Love working with like-minded developers and engineers
+## Stack
 
----
-## 💻 Tech Stack
+[![Stack](https://skillicons.dev/icons?i=java,python,js,php,c,cpp,laravel,flask,nodejs,mysql&perline=10)](https://skillicons.dev)
 
-### Languages
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/assembly/assembly-original.svg" width="40"/> |
-|---|---|---|---|---|---|---|
-| Python | Java | JavaScript | PHP | C | C++ | Assembly (TASM) |
+Also: x86 assembly (TASM).
 
-### Frameworks & Tools
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/> |
-|---|---|---|---|
-| Laravel | Flask | Node.js | MySQL |
+## Certification
 
-## 💭 Inspiration & Motivation
+Information Technology Specialist (ITS) in Java
 
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Random Dev Quote" />
-</div>
+## Contact
 
----
+[LinkedIn](https://linkedin.com/in/pgardose) &nbsp;|&nbsp; [Email](mailto:pearlkristiangardose@gmail.com)
 
-## 📬 Connect With Me
-
-<div align="center">
-  
-  [![GitHub](https://img.shields.io/badge/GitHub-pgardose-181717?style=for-the-badge&logo=github)](https://github.com/pgardose)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pearl%20Kristian-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/pgardose)
-  [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail)](mailto:pearlkristiangardose@gmail.com)
-  
-</div>
-
----
-
-<div align="center">
-  
-  **If you find my projects helpful, please consider giving them a ⭐!**
-  
-  <img src="https://komarev.com/ghpvc/?username=pgardose&style=flat-square&color=58a6ff" alt="Profile views" />
-  
-</div>
+Always happy to talk with people working on AI systems or hardware.
