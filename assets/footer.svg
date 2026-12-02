@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="Open to collaborating with anyone working on AI systems or hardware">
+<style>
+.tr{stroke:#c9a227;stroke-width:2;opacity:.45;fill:none}
+.sl{fill:#fff6c8;opacity:0;animation:l 3s ease-in infinite}
+.sr{fill:#fff6c8;opacity:0;animation:r 3s ease-in infinite}
+@keyframes l{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(220px);opacity:0}}
+@keyframes r{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(-220px);opacity:0}}
+.led{animation:k 3s ease-in-out infinite}
+@keyframes k{0%,85%{fill:#2a2f2c}95%{fill:#5cff9d}100%{fill:#2a2f2c}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="898" height="88" rx="18" fill="#0c2b21" stroke="#1d4a3a" stroke-width="2"/>
+<path class="tr" d="M30 45 H250"/><path class="tr" d="M650 45 H870"/>
+<circle class="sl" cx="30" cy="45" r="3.2"/><circle class="sr" cx="870" cy="45" r="3.2"/>
+<rect x="250" y="20" width="400" height="50" rx="8" fill="#17191d" stroke="#2c3036" stroke-width="2"/>
+<circle class="led" cx="276" cy="45" r="5" fill="#2a2f2c" stroke="#d4af37" stroke-width="1.5"/>
+<text x="462" y="50" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e8efe9">open to collaborating on AI + hardware</text>
+</svg>
