@@ -50,8 +50,8 @@ Also: x86 assembly (TASM).
 <img src="./assets/h-activity.svg" width="100%" alt="Activity" />
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pgardose&show_icons=true&hide_border=false&bg_color=0c2b21&title_color=d4af37&text_color=e8efe9&icon_color=5cff9d&border_color=1d4a3a&border_radius=12" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pgardose&layout=compact&bg_color=0c2b21&title_color=d4af37&text_color=e8efe9&border_color=1d4a3a&border_radius=12" alt="Most used languages" />
+  <img width="49%" src="https://raw.githubusercontent.com/pgardose/pgardose/output/stats.svg" alt="GitHub stats" />
+  <img width="49%" src="https://raw.githubusercontent.com/pgardose/pgardose/output/langs.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -59,7 +59,7 @@ Also: x86 assembly (TASM).
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pgardose&bg_color=0c2b21&color=e8efe9&line=d4af37&point=5cff9d&area=true&area_color=d4af37&hide_border=true&radius=12" alt="Contribution graph" />
+  <img width="100%" src="https://raw.githubusercontent.com/pgardose/pgardose/output/activity.svg" alt="Contributions over the last 60 days" />
 </p>
 
 <p align="center">
